@@ -13,10 +13,13 @@
 
 # Debriefing
 
-Contactgegevens 
+## Contactgegevens 
 Bedrijfsnaam: OBA 
+
 Contactpersoon: Mark Vos 
+
 E-mail: m.vos@oba.nl 
+
 Datum oplevering: week 5
 
 ## Achtergrondinformatie | Wie is de opdrachtgever?
