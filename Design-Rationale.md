@@ -52,7 +52,9 @@ Gebruik van OBA API en Chat GPT API: Het is noodzakelijk om te begrijpen en te l
 
 
 # Probleem definitie
+Het probleem ligt in het gebrek aan toegankelijkheid en gebruiksvriendelijkheid van de huidige digitale zoekomgeving van de OBA voor mensen met beperkte digitale vaardigheden en taalbarrières. Deze groep gebruikers heeft behoefte aan een natuurlijke en laagdrempelige manier om met de informatie van de OBA te communiceren. Daarom is het noodzakelijk om een conversational model te implementeren dat hen in staat stelt om op een natuurlijke wijze vragen te stellen en relevante resultaten te ontvangen. Hierdoor kunnen zij zelfstandig en actief participeren in de digitale samenleving en profiteren van de diensten en informatie van de OBA.
 
+De doelstelling van dit project is om de digitale inclusie in Amsterdam te vergroten door middel van de ontwikkeling van een gebruiksvriendelijke webomgeving. Deze webomgeving moet de gebruikers in staat stellen om op een natuurlijke manier te communiceren met de data van de OBA. Specifiek wordt er gefocust op het verbeteren van de zoekervaring voor mensen die de Nederlandse taal beheersen, maar moeite hebben met de huidige digitale zoekomgeving. Het streven is om een webinterface te creëren die een conversatiebeleving biedt, waar gebruikers zowel kunnen zoeken, vragen stellen als chatten, en op die manier gemakkelijker toegang hebben tot relevante informatie.
 
 # Oplossing
 
