@@ -4,12 +4,15 @@ Welkom lezers,
 
 In dit product biografie vind je ons proces over het vak meesterproef. Hierin documenteren we vijf weken lang hoe het proces is verlopen en wat het eindresultaat is geworden voor het project Laagdrempelig zoeken.
 
-### Teamleden
-- [@AllyssaA](https://github.com/AllyssaA)
-- [@Hoa0](https://github.com/Hoa0)
+## Teamleden
+[@AllyssaA](https://github.com/AllyssaA)
 
-### Opdrachtgever
-- Mark (Oba)
+[@Hoa0](https://github.com/Hoa0)
 
-### Coach
-- Joost
+## Opdrachtgever
+
+ Mark - [Openbare Bibliotheek Amsterdam](https://www.oba.nl/)
+
+## Coach
+
+Joost - [Web Design & Development ](https://github.com/cmda-minor-web)
