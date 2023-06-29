@@ -7,6 +7,37 @@ Voor dit project hebben we een conversatiemodel opgezet, dat aanvankelijk nog ge
 We hebben ervoor gekozen om niet te veel kleuren te gebruiken, om te voorkomen dat het te druk overkomt. Voornamelijk lichte kleuren zijn gebruikt, samen met een donkergroene kleur. Hiermee streven we naar een rustige omgeving voor de gebruiker. Daarnaast is het prototype responsive en wanneer er feedback wordt gegeven aan de gebruiker is het van belang om makkelijke zinnen te gebruiken.
 
 ## Resultaten weergeven vanuit catalogus
+Om resultaten zoals, DVDs, activiteiten, boeken, etc., uit de OBA catalogus te weergeven voegen we  een click eventlistener toe aan elk element met de class `catalogusButton` en voert een zoekopdracht uit op basis van de geselecteerde categorie wanneer op de knop wordt geklikt. Als er zoekresultaten worden gevonden, worden deze weergegeven en worden extra HTML-elementen aan de pagina toegevoegd.
+```js
+document.addEventListener("DOMContentLoaded", () => {
+  const searchButtons = document.querySelectorAll(".catalogusButton");
+
+  searchButtons.forEach((button) => {
+    button.addEventListener("click", async () => {
+      const category = button.dataset.category;
+      const facet = getCategoryFacet(category);
+      const searchTerm = "*"; // Enter desired search term here
+
+      const results = await getResults(searchTerm, facet);
+      console.log(await results);
+
+      if (results.length > 0) {
+        searchResults.innerHTML +=
+          '<ul class="message" tabindex="0"><p>' + category + "</p></ul>";
+
+        searchResults.innerHTML +=
+          '<li class="speechOba" tabindex="0"><p>Wat leuk dat je informatie wilt vinden uit ons overzicht! Hier zijn de resultaten die ik voor je heb gevonden: ' +
+          category +
+          ". Kan ik nog iets voor je zoeken?</p></li>";
+        // Resultaten weergeven met titel bovenaan
+        showResults(category, results);
+      } else {
+        console.log("No results found");
+      }
+    });
+  });
+});
+```
 
 ## User Interface (UI) feedback
 Om de status van de applicatie te beheren hebben we een functie genaamd `uiState` die verschillende states van de gebruikersinterface (UI) afhandelt. Afhankelijk van het opgegeven `typeState` worden specifieke acties uitgevoerd. 
