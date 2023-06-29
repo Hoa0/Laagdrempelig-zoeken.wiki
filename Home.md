@@ -1,1 +1,19 @@
-Welcome to the Laagdrempelig-zoeken wiki!
+# Laagdrempelig zoeken
+
+## Product biografie
+
+Welkom lezers,
+
+In dit product biografie vind je ons proces over het vak meesterproef. Hierin documenteren we vijf weken lang hoe het proces is verlopen en wat het eindresultaat is geworden voor het project Laagdrempelig zoeken.
+
+### Teamleden
+- Allyssa
+- Thuan - Hoa
+
+### Opdrachtgever
+- Mark (Oba)
+
+### Coach
+- Joost
+
+
