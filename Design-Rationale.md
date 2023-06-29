@@ -1,6 +1,4 @@
-# Laagdrempelig zoeken
-
-## Product biografie
+# OBAassistent
 
 Welkom lezers,
 
