@@ -18,7 +18,7 @@ Voordat we de taken onderling verdeelden, hebben we eerst grondig onderzoek geda
 
 ## Vakken
 - Web App from Scratch: Data uit de API halen en dit weergeven aan de gebruiker (data management). Code structuur en staat online.
-- CSS to the rescue: Animaties, responsive, nieuwe tools.
-- HCD: Testen met gebruikers en opdrachtgever & testresultaten.
-- Bowser Tech: localstorage voor meer resultaten laden en op verschillende devices en browsers testen
+- CSS to the Rescue: Animaties, responsive, nieuwe tools.
+- Human Centered Design: Testen met gebruikers en opdrachtgever & testresultaten.
+- Browser Technologies: localstorage voor meer resultaten laden en op verschillende devices en browsers testen
 
