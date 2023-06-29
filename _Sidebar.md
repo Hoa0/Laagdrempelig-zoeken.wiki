@@ -5,3 +5,7 @@
 **Concept**
 * [Ideegeneratie](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Ideegeneratie)
 * [Functionaliteiten](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Functionaliteiten)
+
+**Productbiografie**
+* [Thuan - Hoa](https://github.com/Hoa0/meesterproef-2223/wiki)
+* [Allyssa](https://github.com/AllyssaA/meesterproef-2223/wiki)
