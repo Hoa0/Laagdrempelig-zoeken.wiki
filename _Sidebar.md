@@ -9,6 +9,7 @@
 * [Ideegeneratie](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Ideegeneratie)
 * [Functionaliteiten](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Functionaliteiten)
 * [API Oba](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/API-Oba)
+* [Animatie onderzoek](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Animaties-onderzoek)
 
 **Productbiografie**
 * [Thuan - Hoa](https://github.com/Hoa0/meesterproef-2223/wiki)
