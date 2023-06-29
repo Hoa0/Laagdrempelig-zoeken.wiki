@@ -4,3 +4,4 @@
 
 **Concept**
 * [Ideegeneratie](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Ideegeneratie)
+* [Functionaliteiten](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Functionaliteiten)
