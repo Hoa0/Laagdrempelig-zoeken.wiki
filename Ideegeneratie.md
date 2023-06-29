@@ -12,3 +12,13 @@ Om een duidelijk beeld te krijgen van wat we de komende vijf weken willen implem
 
 <img src="" width="200">
 
+## Moodboard
+
+Voordat we de taken onderling verdeelden, hebben we eerst grondig onderzoek gedaan naar bestaande AI-toepassingen. We hebben ook moodboards gemaakt om een beeld te krijgen van het gewenste uiterlijk van ons prototype en om te verkennen welke functionaliteiten we kunnen overnemen of verbeteren. Deze stap heeft ons geholpen om een duidelijk idee te vormen van de visie en mogelijkheden voor ons project.
+
+## Vakken
+- Web App from scratch: Data uit de API halen en dit weergeven aan de gebruiker.
+- Css to the rescue: Animaties en nieuwe tools.
+- Browser technologie: localstorage & responsive
+- HCD: taalniveau en digitaal achterstand (doelgroep)
+
