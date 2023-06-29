@@ -105,5 +105,38 @@ if (response.ok) {
 Over het algemeen laat de code zien hoe de client-side en server-side op elkaar inwerken. De client-side initieert een verzoek aan de server-side, die de bewerkingen uitvoert en het antwoord terugstuurt naar de client-side voor verdere verwerking.
 
 ## Interactie met zoekresultaten
+Op elke zoekresultaat kan je meer details over het resultaat lezen. Deze code voegt een event listener toe aan een element met de variabele `resultItem`. Wanneer er op dat element wordt geklikt, wordt de bijbehorende functie uitgevoerd.
+```js
+resultItem.addEventListener("click", () => {
+    const itemDetails = [
+      { img: img },
+      { text: `${title}` },
+      { text: `${author}` },
+      { text: `Samenvatting: ${summariesText}` },
+      { text: `Talen: ${language}` },
+      { text: `Uitgever: ${publisher}` },
+      { text: "Delen", link: detailLinks },
+    ];
+```
+In de functie wordt een array genaamd itemDetails gedefinieerd. Deze array bevat meerdere objecten met verschillende eigenschappen. 
+
 
 ## Zoekresultaten delen
+In de functie wordt de tekst van `item.link` gekopieerd naar het klembord met behulp van `navigator.clipboard.writeText(item.link)`. Als het kopiëren succesvol is, wordt er een bericht naar de console gelogd met de gekopieerde link en wordt de functie `uiState("copied")` aangeroepen om de gebruiker feedback te geven.
+
+Als het kopiëren mislukt, wordt er een foutmelding naar de console gelogd met de bijbehorende fout en wordt de functie `uiState("noLink")` aangeroepen om de gebruiker feedback te geven.
+```js
+button.addEventListener("click", () => {
+          navigator.clipboard
+            .writeText(item.link)
+            .then(() => {
+              console.log("Link copied to clipboard:", item.link);
+              // Provide user feedback or perform other actions after successful copy
+              uiState("copied");
+            })
+            .catch((error) => {
+              console.error("Failed to copy link:", error);
+              // Handle the error or provide user feedback
+              uiState("noLink");
+            });
+```
