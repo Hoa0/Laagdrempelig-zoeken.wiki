@@ -3,7 +3,7 @@
 * [Design-Rationale](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Design-Rationale)
 
 **Concept**
-* [Oplossing: OBAassistent]()
+* [Oplossing: OBAassistent](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Oplossing:-OBAassistent)
 * [Ideegeneratie](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Ideegeneratie)
 * [Functionaliteiten](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Functionaliteiten)
 * [API Oba](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/API-Oba)
