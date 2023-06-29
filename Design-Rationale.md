@@ -56,7 +56,3 @@ Het probleem ligt in het gebrek aan toegankelijkheid en gebruiksvriendelijkheid 
 
 De doelstelling van dit project is om de digitale inclusie in Amsterdam te vergroten door middel van de ontwikkeling van een gebruiksvriendelijke webomgeving. Deze webomgeving moet de gebruikers in staat stellen om op een natuurlijke manier te communiceren met de data van de OBA. Specifiek wordt er gefocust op het verbeteren van de zoekervaring voor mensen die de Nederlandse taal beheersen, maar moeite hebben met de huidige digitale zoekomgeving. Het streven is om een webinterface te creëren die een conversatiebeleving biedt, waar gebruikers zowel kunnen zoeken, vragen stellen als chatten, en op die manier gemakkelijker toegang hebben tot relevante informatie.
 
-# Oplossing
-
-
-# Code uitvoering
