@@ -8,8 +8,8 @@ We hebben ervoor gekozen om niet te veel kleuren te gebruiken, om te voorkomen d
 
 ## Resultaten weergeven vanuit catalogus
 
-## Gebruikersinterface feedback
-Om de status van de applicatie te beheren hebben we een functie genaamd uiState die verschillende states (toestanden) van de gebruikersinterface (UI) afhandelt. Afhankelijk van het opgegeven `typeState` worden specifieke acties uitgevoerd. 
+## User Interface (UI) feedback
+Om de status van de applicatie te beheren hebben we een functie genaamd `uiState` die verschillende states van de gebruikersinterface (UI) afhandelt. Afhankelijk van het opgegeven `typeState` worden specifieke acties uitgevoerd. 
 
 ```js
 export function uiState(typeState, param = "") {
