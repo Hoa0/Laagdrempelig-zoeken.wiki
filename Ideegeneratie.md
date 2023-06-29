@@ -20,5 +20,5 @@ Voordat we de taken onderling verdeelden, hebben we eerst grondig onderzoek geda
 - Web App from scratch: Data uit de API halen en dit weergeven aan de gebruiker.
 - Css to the rescue: Animaties en nieuwe tools.
 - Browser technologie: localstorage & responsive
-- HCD: taalniveau en digitaal achterstand (doelgroep)
+- HCD: taalniveau en digitaal achterstand (doelgroep), UI/UX
 
