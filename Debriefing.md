@@ -8,8 +8,7 @@
   * [Randvoorwaarden](#randvoorwaarden)
   * [User stories](#user-stories)
 - [Probleem definitie](#probleem-definitie)
-- [Oplossing](#oplossing)
-- [Code uitvoering](#code-uitvoering)
+
 
 # Debriefing
 
