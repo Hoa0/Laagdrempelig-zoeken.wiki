@@ -17,8 +17,8 @@ Om een duidelijk beeld te krijgen van wat we de komende vijf weken willen implem
 Voordat we de taken onderling verdeelden, hebben we eerst grondig onderzoek gedaan naar bestaande AI-toepassingen. We hebben ook moodboards gemaakt om een beeld te krijgen van het gewenste uiterlijk van ons prototype en om te verkennen welke functionaliteiten we kunnen overnemen of verbeteren. Deze stap heeft ons geholpen om een duidelijk idee te vormen van de visie en mogelijkheden voor ons project.
 
 ## Vakken
-- Web App from scratch: Data uit de API halen en dit weergeven aan de gebruiker (data management). Code structuur en staat online.
-- Css to the rescue: Animaties, responsive, nieuwe tools.
+- Web App from Scratch: Data uit de API halen en dit weergeven aan de gebruiker (data management). Code structuur en staat online.
+- CSS to the rescue: Animaties, responsive, nieuwe tools.
 - HCD: Testen met gebruikers en opdrachtgever & testresultaten.
 - Bowser Tech: localstorage voor meer resultaten laden en op verschillende devices en browsers testen
 
