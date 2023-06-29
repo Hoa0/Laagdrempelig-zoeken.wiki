@@ -2,7 +2,7 @@
 
 **Debriefing**
 * [Inleiding](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Inleiding#project-laagdrempelig-zoeken)
-* [Debriefing](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Design-Rationale)
+* [Debriefing](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Debriefing)
 
 **Concept**
 * [Oplossing: OBAassistent](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Oplossing:-OBAassistent)
