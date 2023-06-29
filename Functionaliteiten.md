@@ -17,7 +17,7 @@ In de search.js file heb ik een eventlistener voor de form submit event. Wanneer
 searchForm.addEventListener("submit", handleSearchFormSubmit);
 ```
 
-Binnen de function `handleSearchFormSubmit` gebruik ik de fetch function om een POST-request te maken naar /api/search endpoint op de server te sturen. 
+Binnen de function `handleSearchFormSubmit` wordt er gebruik gemaakt van een fetch function om een POST-request te maken naar /api/search endpoint op de server te sturen. 
 
 ```js
 try {
@@ -32,16 +32,14 @@ try {
     });
 ```
 
-De server-side code in de homeController.js  verwerkt dit endpoint. Het ontvangt de request en haalt de query uit de request body en stelt de API URL samen met de benodigde parameters.
+De server-side code in de `homeController.js` verwerkt dit endpoint. Het ontvangt de request en haalt de query uit de request body en stelt de API URL samen met de benodigde parameters.
 
 ```js
 export const fetchData = async (req, res) => {
-  const publicKey = "0076bc3bc11d080e07a303360178002a";
+  const publicKey = "enter_key";
   const query = req.body.query;
 
   const apiUrl = "https://zoeken.oba.nl/api/v1/search/?q=" + query;
-  const publicKeyParam = `&authorization=${publicKey}`;
-  const outputParam = "&output=json";
 
   const apiUrlWithParams = apiUrl + publicKeyParam + outputParam;
   const corsApiUrl = apiUrlWithParams;
