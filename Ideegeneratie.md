@@ -10,7 +10,7 @@ Ideeëngeneratie is een essentieel onderdeel van het ontwikkelingsproces voor di
 
 Om een duidelijk beeld te krijgen van wat we de komende vijf weken willen implementeren, hebben we gebruik gemaakt van de MoSCoW-methode.
 
-<img src="" width="200">
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/moscow.jpg" width="600">
 
 ## Moodboard
 
