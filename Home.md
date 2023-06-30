@@ -1,4 +1,4 @@
-# OBAassistent
+# Design Rationale
 
 <img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk5/final.png" width="600">
 
