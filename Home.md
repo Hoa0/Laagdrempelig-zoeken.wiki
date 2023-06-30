@@ -1,6 +1,7 @@
 # OBAassistent
 
-<img scr="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk5/final-4.png" width="200">
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk5/final-4.png" width="600">
+
 
 Welkom lezers,
 
