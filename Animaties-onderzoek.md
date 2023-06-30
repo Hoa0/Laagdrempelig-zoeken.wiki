@@ -77,3 +77,8 @@ new rive.Rive({
 });
 ```
 
+**Rive omgeving waar je animatie kan maken**
+
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/riveTest.png" width="600">
+
+
