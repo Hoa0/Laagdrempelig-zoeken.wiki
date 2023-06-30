@@ -69,3 +69,11 @@ Het voordeel van Rive Animation is dat het platform onafhankelijk is en werkt op
 
 Als je alleen 2D-animatie wilt maken en integreren, kan Rive Animation Library een goede keuze zijn.
 
+``` JavaScript
+new rive.Rive({
+    src: "../asset/obabuddy.riv",
+    canvas: document.getElementById("canvas"),
+    autoplay: true
+});
+```
+
