@@ -1,4 +1,5 @@
 # MoSCoW
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/moscow.jpg" width="600">
 
 ## Conversation Model
 
