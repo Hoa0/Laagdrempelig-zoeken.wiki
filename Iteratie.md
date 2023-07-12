@@ -26,8 +26,13 @@ Hoewel deze uistates niet gebaseerd zijn op echte Natural Language Processing (N
 Deze toevoeging van logische uistates heeft geleid tot een meer natuurlijke dialoog tussen de gebruiker en de OBA-assistent. Gebruikers ontvangen gepaste antwoorden en reacties op basis van hun interactie met de assistent, wat bijdraagt aan een meer vloeiende en gebruiksvriendelijke zoekervaring.
 
 ## Instructies
-Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de chat, hebben we een instructiemodule toegevoegd aan de OBA-assistent. Deze module informeert gebruikers over de functionaliteit van de chat en legt uit wat ze kunnen verwachten van de interactie met de assistent.
+Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de chat, hebben we een instructie als hulpmiddel toegevoegd aan de OBA-assistent. Deze hulpmiddel informeert gebruikers over de functionaliteit van de chat en legt uit wat ze kunnen verwachten van de interactie met de assistent.
 
 ![SCREENSHOT instructies]()
 
-Met behulp van deze instructiemodule worden gebruikers voorzien van duidelijke instructies over hoe ze de chat kunnen gebruiken en hoe ze het meeste uit hun zoekervaring kunnen halen. Ze krijgen inzicht in de mogelijkheden en functies van de OBA-assistent, evenals tips en aanwijzingen over hoe ze hun zoekopdrachten kunnen formuleren om de gewenste informatie te vinden.
+Met behulp van deze instructie worden gebruikers voorzien van duidelijke instructies over hoe ze de chat kunnen gebruiken en hoe ze het meeste uit hun zoekervaring kunnen halen. Ze krijgen inzicht in de mogelijkheden en functies van de OBA-assistent, evenals tips en aanwijzingen over hoe ze hun zoekopdrachten kunnen formuleren om de gewenste informatie te vinden.
+
+# Conclusie
+We hebben verschillende verbeteringen doorgevoerd in de ontwikkeling van de OBA-assistent om de gebruiksvriendelijkheid te verbeteren. Ons werk was gericht op drie belangrijke aspecten: het verduidelijken van de rol van de chatbot, het herstructureren van de chatinterface naar een chronologische volgorde en het toevoegen van gebruikersstaten en instructies om gebruikers te begeleiden tijdens hun interactie met de chat.
+
+Al deze verbeteringen dragen bij aan een verbeterde gebruiksvriendelijkheid van de OBA-assistent. Gebruikers hebben nu een duidelijkere en intuïtievere ervaring bij het gebruik van de chat, waardoor ze gemakkelijker informatie kunnen vinden en hun interactie met de assistent kunnen sturen. Met deze verbeteringen hopen we de tevredenheid van gebruikers te vergroten en hun zoekervaring te optimaliseren.
