@@ -17,13 +17,13 @@ Om dit probleem op te lossen, hebben we de chatinterface herzien en aangepast na
 Deze verbetering draagt bij aan een vloeiendere en intuïtievere ervaring voor de gebruikers van de OBA-assistent. Ze kunnen nu gemakkelijk door de conversatie navigeren zonder verward te raken door een onlogische volgorde van de chatberichten.
 
 ## Chatbot response 
-Om de gebruikerservaring te verbeteren, hebben we verschillende uistates geïmplementeerd in de OBA-assistent. Deze uistates stellen de assistent in staat om gepaste antwoorden en reacties te geven op basis van de acties en input van de gebruiker. Bijvoorbeeld, wanneer een gebruiker iets invoert, zal de OBA-assistent reageren met "Hier zijn de gevonden resultaten" en de relevante zoekresultaten tonen. Als er geen resultaten zijn gevonden, zal de assistent een bericht zoals "Niet gevonden wat je zocht? Probeer het nog een keer" weergeven, waardoor de gebruiker wordt aangemoedigd om een nieuwe zoekpoging te doen.
+Om de gebruikerservaring te verbeteren, hebben we verschillende chatbot reacties geïmplementeerd in de OBA-assistent. Deze reacties stellen de assistent in staat om gepaste antwoorden en reacties te geven op basis van de acties en input van de gebruiker. Bijvoorbeeld, wanneer een gebruiker iets invoert, zal de OBA-assistent reageren met "Hier zijn de gevonden resultaten" en de relevante zoekresultaten tonen. Als er geen resultaten zijn gevonden, zal de assistent een bericht zoals "Niet gevonden wat je zocht? Probeer het nog een keer" weergeven, waardoor de gebruiker wordt aangemoedigd om een nieuwe zoekpoging te doen.
 
 ![SCREENSHOT chat UI]()
 
-Hoewel deze uistates niet gebaseerd zijn op echte Natural Language Processing (NLP), hebben we ze ontwikkeld om een gelijkaardige interactie-ervaring te bieden. Door gebruik te maken van deze uistates, kan de OBA-assistent de gebruiker op een intuïtieve en begrijpelijke manier begeleiden tijdens het zoekproces.
+Hoewel deze reacties niet gebaseerd zijn op echte Natural Language Processing (NLP), hebben we ze ontwikkeld om een gelijkaardige interactie-ervaring te bieden. Door gebruik te maken van deze reacties, kan de OBA-assistent de gebruiker op een intuïtieve en begrijpelijke manier begeleiden tijdens het zoekproces.
 
-Deze toevoeging van logische uistates heeft geleid tot een meer natuurlijke dialoog tussen de gebruiker en de OBA-assistent. Gebruikers ontvangen gepaste antwoorden en reacties op basis van hun interactie met de assistent, wat bijdraagt aan een meer vloeiende en gebruiksvriendelijke zoekervaring.
+Deze toevoeging van logische reacties heeft geleid tot een meer natuurlijke dialoog tussen de gebruiker en de OBA-assistent. Gebruikers ontvangen gepaste antwoorden en reacties op basis van hun interactie met de assistent, wat bijdraagt aan een meer vloeiende en gebruiksvriendelijke zoekervaring.
 
 ## Instructies
 Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de chat, hebben we een instructie als hulpmiddel toegevoegd aan de OBA-assistent. Deze hulpmiddel informeert gebruikers over de functionaliteit van de chat en legt uit wat ze kunnen verwachten van de interactie met de assistent.
@@ -33,6 +33,6 @@ Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de 
 Met behulp van deze instructie worden gebruikers voorzien van duidelijke instructies over hoe ze de chat kunnen gebruiken en hoe ze het meeste uit hun zoekervaring kunnen halen. Ze krijgen inzicht in de mogelijkheden en functies van de OBA-assistent, evenals tips en aanwijzingen over hoe ze hun zoekopdrachten kunnen formuleren om de gewenste informatie te vinden.
 
 # Conclusie
-We hebben verschillende verbeteringen doorgevoerd in de ontwikkeling van de OBA-assistent om de gebruiksvriendelijkheid te verbeteren. Ons werk was gericht op drie belangrijke aspecten: het verduidelijken van de rol van de chatbot, het herstructureren van de chatinterface naar een chronologische volgorde en het toevoegen van UI states en instructies om gebruikers te begeleiden tijdens hun interactie met de chat.
+We hebben verschillende verbeteringen doorgevoerd in de ontwikkeling van de OBA-assistent om de gebruiksvriendelijkheid te verbeteren. Ons werk was gericht op drie belangrijke aspecten: het verduidelijken van de rol van de chatbot, het herstructureren van de chatinterface naar een chronologische volgorde en het toevoegen van chatbot reacties en instructies om gebruikers te begeleiden tijdens hun interactie met de chat.
 
 Al deze verbeteringen dragen bij aan een verbeterde gebruiksvriendelijkheid van de OBA-assistent. Gebruikers hebben nu een duidelijkere en intuïtievere ervaring bij het gebruik van de chat, waardoor ze gemakkelijker informatie kunnen vinden en hun interactie met de assistent kunnen sturen. Met deze verbeteringen hopen we de tevredenheid van gebruikers te vergroten en hun zoekervaring te optimaliseren.
