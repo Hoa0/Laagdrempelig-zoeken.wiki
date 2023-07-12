@@ -14,3 +14,9 @@
 **Productbiografie**
 * [Thuan - Hoa](https://github.com/Hoa0/meesterproef-2223/wiki)
 * [Allyssa](https://github.com/AllyssaA/meesterproef-2223/wiki)
+
+**Herkansing**
+* [Feedback]()
+* [User test]()
+* [Iteratie]()
+
