@@ -16,7 +16,7 @@ Om dit probleem op te lossen, hebben we de chatinterface herzien en aangepast na
 
 Deze verbetering draagt bij aan een vloeiendere en intuïtievere ervaring voor de gebruikers van de OBA-assistent. Ze kunnen nu gemakkelijk door de conversatie navigeren zonder verward te raken door een onlogische volgorde van de chatberichten.
 
-## UI 
+## Chatbot response 
 Om de gebruikerservaring te verbeteren, hebben we verschillende uistates geïmplementeerd in de OBA-assistent. Deze uistates stellen de assistent in staat om gepaste antwoorden en reacties te geven op basis van de acties en input van de gebruiker. Bijvoorbeeld, wanneer een gebruiker iets invoert, zal de OBA-assistent reageren met "Hier zijn de gevonden resultaten" en de relevante zoekresultaten tonen. Als er geen resultaten zijn gevonden, zal de assistent een bericht zoals "Niet gevonden wat je zocht? Probeer het nog een keer" weergeven, waardoor de gebruiker wordt aangemoedigd om een nieuwe zoekpoging te doen.
 
 ![SCREENSHOT chat UI]()
