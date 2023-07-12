@@ -4,7 +4,7 @@ Een van de opmerkingen van de docenten was dat het onderscheid tussen de chatbot
 
 Een ander punt van kritiek was dat er te veel tekst in de introductie van ons project stond. Dit kan overweldigend zijn voor de gebruiker en hun interesse verminderen.
 
-Een ander probleem was dat de volgorde van de chat onlogisch is, waardoor de gebruiker verdwaald kan raakte en heen en weer moest scrollen. Dit kan de gebruikers ervaring negatief beïnvloeden en frustraties veroorzaken.
+Een ander probleem was dat de volgorde van de chat onlogisch is, waardoor de gebruiker verdwaald kan raken en heen en weer moest scrollen. Dit kan de gebruikers ervaring negatief beïnvloeden en frustraties veroorzaken.
 
 Tot slot gaven docenten aan dat de presentatie van ons project context en uitleg miste. Ze wisten niet goed waar ze naar keken.
 
