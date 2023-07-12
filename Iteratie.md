@@ -1,0 +1,28 @@
+We hebben verschillende verbeteringen doorgevoerd om de gebruiksvriendelijkheid van de OBA-assistent te vergroten.
+
+## Tekst in intro
+Een van de belangrijkste feedbackpunten was dat het onderscheid tussen de robot en de gebruiker niet duidelijk genoeg was. Daarnaast was er veel tekst in het introductiescherm, wat een overweldigend effect had op de gebruiker. Om deze problemen aan te pakken, hebben we het design aangepast. We hebben ervoor gezorgd dat de rol van de robot in het interactieproces duidelijker wordt gecommuniceerd. Ook hebben we de hoeveelheid tekst verminderd, zodat de gebruiker een meer gestroomlijnde en begrijpelijke ervaring heeft bij het starten van een zoekopdracht.
+
+![SCREENSHOT MEER LEZEN]()
+
+## Chat
+Een chronologische chat werkt op basis van het principe dat de berichten in de volgorde worden weergegeven waarin ze zijn verzonden. Dit betekent dat oudere berichten bovenaan staan en de nieuwere berichten onderaan worden toegevoegd. Door deze structuur kunnen gebruikers de conversatie gemakkelijk volgen en begrijpen hoe de dialoog zich ontvouwt.
+
+In eerdere versies van de OBA-assistent was er sprake van een onlogische volgorde van de chatberichten, waardoor het voor gebruikers verwarrend was om de conversatie te volgen. Ze moesten heen en weer scrollen tussen berichten om de chronologie te begrijpen, wat een negatieve invloed had op de gebruikerservaring.
+
+![SCREENSHOT chatinterface]()
+
+Om dit probleem op te lossen, hebben we de chatinterface herzien en aangepast naar een chronologische structuur. Nu worden de berichten in de juiste volgorde weergegeven, waarbij nieuwe berichten onderaan worden toegevoegd. Hierdoor is het voor gebruikers veel eenvoudiger om de dialoog te volgen en te begrijpen hoe de interactie verloopt.
+
+Deze verbetering draagt bij aan een vloeiendere en intuïtievere ervaring voor de gebruikers van de OBA-assistent. Ze kunnen nu gemakkelijk door de conversatie navigeren zonder verward te raken door een onlogische volgorde van de chatberichten.
+
+## UI 
+Om de gebruikerservaring te verbeteren, hebben we verschillende uistates geïmplementeerd in de OBA-assistent. Deze uistates stellen de assistent in staat om gepaste antwoorden en reacties te geven op basis van de acties en input van de gebruiker. Bijvoorbeeld, wanneer een gebruiker iets invoert, zal de OBA-assistent reageren met "Hier zijn de gevonden resultaten" en de relevante zoekresultaten tonen. Als er geen resultaten zijn gevonden, zal de assistent een bericht zoals "Niet gevonden wat je zocht? Probeer het nog een keer" weergeven, waardoor de gebruiker wordt aangemoedigd om een nieuwe zoekpoging te doen.
+
+![SCREENSHOT chat UI]()
+
+Hoewel deze uistates niet gebaseerd zijn op echte Natural Language Processing (NLP), hebben we ze ontwikkeld om een gelijkaardige interactie-ervaring te bieden. Door gebruik te maken van deze uistates, kan de OBA-assistent de gebruiker op een intuïtieve en begrijpelijke manier begeleiden tijdens het zoekproces.
+
+Deze toevoeging van logische uistates heeft geleid tot een meer natuurlijke dialoog tussen de gebruiker en de OBA-assistent. Gebruikers ontvangen gepaste antwoorden en reacties op basis van hun interactie met de assistent, wat bijdraagt aan een meer vloeiende en gebruiksvriendelijke zoekervaring.
+
+## Instructies
