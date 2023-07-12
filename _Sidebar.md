@@ -18,5 +18,5 @@
 **Herkansing**
 * [Feedback](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Feedback)
 * [User test](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/User-test)
-* [Iteratie]()
+* [Iteratie](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Iteratie)
 
