@@ -16,7 +16,7 @@
 * [Allyssa](https://github.com/AllyssaA/meesterproef-2223/wiki)
 
 **Herkansing**
-* [Feedback]()
+* [Feedback](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/Feedback)
 * [User test]()
 * [Iteratie]()
 
