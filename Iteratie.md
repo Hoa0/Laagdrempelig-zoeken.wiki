@@ -4,7 +4,7 @@ We hebben verschillende verbeteringen doorgevoerd om de gebruiksvriendelijkheid 
 Een van de belangrijkste feedbackpunten was dat het onderscheid tussen de robot en de gebruiker niet duidelijk genoeg was. Daarnaast was er veel tekst in het introductiescherm, wat een overweldigend effect had op de gebruiker. Om deze problemen aan te pakken, hebben we het design aangepast. We hebben ervoor gezorgd dat de rol van de chatbot in het interactieproces duidelijker wordt gecommuniceerd. Ook hebben we de hoeveelheid tekst verminderd, zodat de gebruiker een meer gestroomlijnde en begrijpelijke ervaring heeft bij het starten van een zoekopdracht.
 
 ![SCREENSHOT Beginscherm](https://github.com/Hoa0/Laagdrempelig-zoeken/blob/main/public/img/instructions/beginScherm.png)
-![SCREENSHOT Beginscherm lees meer ](https://github.com/Hoa0/Laagdrempelig-zoeken/blob/main/public/img/instructions/introLeesmeer.png)
+![SCREENSHOT Beginscherm lees meer ](https://github.com/Hoa0/Laagdrempelig-zoeken/blob/main/public/img/instructions/leesmeerIntro.png)
 
 ## Chat
 Een chronologische chat werkt op basis van het principe dat de berichten in de volgorde worden weergegeven waarin ze zijn verzonden. Dit betekent dat oudere berichten bovenaan staan en de nieuwere berichten onderaan worden toegevoegd. Door deze structuur kunnen gebruikers de conversatie gemakkelijk volgen en begrijpen hoe de dialoog zich ontvouwt.
