@@ -29,7 +29,7 @@ Deze toevoeging van logische reacties heeft geleid tot een meer natuurlijke dial
 ## Instructies
 Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de chat, hebben we een instructie als hulpmiddel toegevoegd aan de OBA-assistent. Deze hulpmiddel informeert gebruikers over de functionaliteit van de chat en legt uit wat ze kunnen verwachten van de interactie met de assistent.
 
-![SCREENSHOT instructies]()
+![SCREENSHOT chat UI](https://github.com/Hoa0/Laagdrempelig-zoeken/blob/main/public/img/instructions/instructies.png)
 
 Met behulp van deze instructie worden gebruikers voorzien van duidelijke instructies over hoe ze de chat kunnen gebruiken en hoe ze het meeste uit hun zoekervaring kunnen halen. Ze krijgen inzicht in de mogelijkheden en functies van de OBA-assistent, evenals tips en aanwijzingen over hoe ze hun zoekopdrachten kunnen formuleren om de gewenste informatie te vinden.
 
