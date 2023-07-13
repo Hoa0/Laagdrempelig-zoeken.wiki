@@ -34,9 +34,10 @@ Om de gebruikers te ondersteunen en te begeleiden tijdens hun interactie met de 
 Met behulp van deze instructie worden gebruikers voorzien van duidelijke instructies over hoe ze de chat kunnen gebruiken en hoe ze het meeste uit hun zoekervaring kunnen halen. Ze krijgen inzicht in de mogelijkheden en functies van de OBA-assistent, evenals tips en aanwijzingen over hoe ze hun zoekopdrachten kunnen formuleren om de gewenste informatie te vinden.
 
 # Conclusie
-We hebben verschillende verbeteringen doorgevoerd in de ontwikkeling van de OBA-assistent om de gebruiksvriendelijkheid te verbeteren. Ons werk was gericht op drie belangrijke aspecten: 
-- het verduidelijken van de rol van de chatbot
-- het herstructureren van de chat interface naar een chronologische volgorde
-- het toevoegen van chatbot reacties en instructies om gebruikers te begeleiden tijdens hun interactie met de chat
+We hebben verschillende verbeteringen doorgevoerd in de ontwikkeling van de OBA-assistent om de gebruiksvriendelijkheid te verbeteren. Ons werk was gericht op belangrijke aspecten: 
+- Het verduidelijken van de rol van de chatbot
+- Het herstructureren van de chat interface naar een chronologische volgorde
+- Het toevoegen van chatbot reacties
+- Instructies om gebruikers te begeleiden tijdens hun interactie met de chat
 
 Al deze verbeteringen dragen bij aan een verbeterde gebruiksvriendelijkheid van de OBA-assistent. Gebruikers hebben nu een duidelijkere en intuïtievere ervaring bij het gebruik van de chat, waardoor ze gemakkelijker informatie kunnen vinden en hun interactie met de assistent kunnen sturen. Met deze verbeteringen hopen we de tevredenheid van gebruikers te vergroten en hun zoekervaring te optimaliseren.
